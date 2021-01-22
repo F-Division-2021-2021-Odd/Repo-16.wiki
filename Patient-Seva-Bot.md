@@ -8,12 +8,10 @@
 |4|Esha|01fe20bar003|nresha|
 |5|Krishnaveni|01fe20bar045|01fe20bar045|
 
-## Pertinent information
-|Sl.no|Components used|Mechanism|Links|
- |-|-|-|-|
 
 
 |Sl.no|Questions|Answers|O|C|F|
 |-|-|-|-|-|-|
 |1|What about budget?|₹3000||✓||
 |2|What are the dimensions you need|1.5ft,1.5ft,1.5ft||✓||
+|3|What should be the weight of bot|2kg||✓||
